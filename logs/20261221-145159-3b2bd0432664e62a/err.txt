@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-orqfiz9c\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-yz0ecqyg\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-x_0_45hn\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-kld7z5va\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-lwag_aho\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-nwe5s9o0\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-qk6rbzy5\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed
+=== #8 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-r0e22xhu\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed
+=== #9 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-6yblal0i\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed
+=== #10 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-79soryiv\main.py", line 5
+    print(sum("99")
+         ^
+SyntaxError: '(' was never closed

@@ -1,0 +1,5 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-vua5yahx\main.py", line 18, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'

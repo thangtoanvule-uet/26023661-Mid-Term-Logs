@@ -1,0 +1,28 @@
+=== #1 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-l_4ndken\main.py", line 8
+    a, b = input().split()
+IndentationError: expected an indented block after 'else' statement on line 4
+=== #2 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-uo46nvn5\main.py", line 8
+    a, b = input().split()
+IndentationError: expected an indented block after 'else' statement on line 4
+=== #3 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-4c504zm5\main.py", line 8
+    a, b = input().split()
+IndentationError: expected an indented block after 'else' statement on line 4
+=== #4 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ybz1gkye\main.py", line 8
+    a, b = input().split()
+IndentationError: expected an indented block after 'else' statement on line 4
+=== #5 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-wrfdsylp\main.py", line 8
+    a, b = input().split()
+IndentationError: expected an indented block after 'else' statement on line 4
+=== #6 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-hjjprb9l\main.py", line 8
+    a, b = input().split()
+IndentationError: expected an indented block after 'else' statement on line 4
+=== #7 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-0nuy4ro0\main.py", line 8
+    a, b = input().split()
+IndentationError: expected an indented block after 'else' statement on line 4

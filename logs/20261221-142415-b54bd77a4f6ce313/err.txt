@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-vtvu159g\main.py", line 15, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-vtvu159g\main.py", line 7, in is_isomorphic
+    kq[a[i]] = kq.get(a[i],"") + "b[i]"
+               ^^^^^^
+AttributeError: 'list' object has no attribute 'get'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-b4gpf77_\main.py", line 15, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-b4gpf77_\main.py", line 7, in is_isomorphic
+    kq[a[i]] = kq.get(a[i],"") + "b[i]"
+               ^^^^^^
+AttributeError: 'list' object has no attribute 'get'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-k2fbwedj\main.py", line 15, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-k2fbwedj\main.py", line 7, in is_isomorphic
+    kq[a[i]] = kq.get(a[i],"") + "b[i]"
+               ^^^^^^
+AttributeError: 'list' object has no attribute 'get'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-cxldaayq\main.py", line 15, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-cxldaayq\main.py", line 7, in is_isomorphic
+    kq[a[i]] = kq.get(a[i],"") + "b[i]"
+               ^^^^^^
+AttributeError: 'list' object has no attribute 'get'

@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-6fav2m08\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-zuzrrhog\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-xhj7j6bj\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-r49fevz4\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-1ohgpn_k\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-q3ol5sf2\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ym63gi88\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-kmwwsldi\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-uikycug5\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-humr73jy\main.py", line 5, in <module>
+    print(sum(kq[0]))
+          ~~~^^^^^^^
+TypeError: 'int' object is not iterable

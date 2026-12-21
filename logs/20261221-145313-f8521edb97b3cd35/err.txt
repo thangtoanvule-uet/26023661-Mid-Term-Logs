@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-r12fksgs\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-5lm0_5z3\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ewtpv46f\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-pvnmxjhe\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-2_bivef1\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-17ie4x04\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-b6z71amj\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-cxvuv1um\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-qhfg_j55\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-8h766pxq\main.py", line 5, in <module>
+    n = kq.strip("[]").split(", ")
+        ^^^^^^^^
+AttributeError: 'list' object has no attribute 'strip'

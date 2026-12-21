@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-zeejfifj\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-zeejfifj\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-6sy7uf1h\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-6sy7uf1h\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-sio3x4gl\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-sio3x4gl\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-_awyedq7\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-_awyedq7\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-10acjyp6\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-10acjyp6\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-9sua5__p\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-9sua5__p\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero

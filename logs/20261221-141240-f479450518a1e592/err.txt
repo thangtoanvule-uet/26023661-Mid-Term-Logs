@@ -1,0 +1,50 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-vqn5sz14\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-k8zflssh\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-y1p0wwy9\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'
+=== #34 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-8w4hma86\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'
+=== #44 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-hq68pgda\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'
+=== #54 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-3r9_6c26\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'
+=== #64 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-s4328gm4\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'
+=== #74 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-j6ob2ldb\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'
+=== #84 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ie_353b0\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'
+=== #94 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-76zgxl0e\main.py", line 24, in <module>
+    t = min(x1,x2)
+TypeError: '<' not supported between instances of 'complex' and 'complex'

@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-mwn0pf8_\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-2avrwcim\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-_ai26h0_\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-fn9h5vs6\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-6rw4z2uh\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-iosqjykz\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-wkhz7wy5\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-tei87048\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-x90u7xf5\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-9f653cz2\main.py", line 5, in <module>
+    n = ",".join(kq)
+TypeError: sequence item 0: expected str instance, int found

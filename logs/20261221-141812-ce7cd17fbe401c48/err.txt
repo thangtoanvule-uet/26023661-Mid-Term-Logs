@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-n2s4_q7a\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #2 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-_keatp74\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #3 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-xfd5kt4f\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #4 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-boro6rrg\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #5 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-pmf9j9sh\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #6 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ttu0gnlq\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #7 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-lx_u72yf\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #8 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-sqjssy7v\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #9 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-mkxwvmku\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #10 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-po3dfqhr\main.py", line 4
+    print n
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?

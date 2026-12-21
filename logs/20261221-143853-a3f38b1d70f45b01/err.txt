@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ez1s_xk8\main.py", line 9
+    if len(v[k]) != len(v[k])
+                             ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-moekzfg1\main.py", line 9
+    if len(v[k]) != len(v[k])
+                             ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-djqvz1oa\main.py", line 9
+    if len(v[k]) != len(v[k])
+                             ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-x2zo52bf\main.py", line 9
+    if len(v[k]) != len(v[k])
+                             ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-80dfnpa2\main.py", line 9
+    if len(v[k]) != len(v[k])
+                             ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-55jq2c5u\main.py", line 9
+    if len(v[k]) != len(v[k])
+                             ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-zi9gk_r9\main.py", line 9
+    if len(v[k]) != len(v[k])
+                             ^
+SyntaxError: expected ':'

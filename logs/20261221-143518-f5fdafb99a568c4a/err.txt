@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-wdcg6cr1\main.py", line 12, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-wdcg6cr1\main.py", line 7, in is_isomorphic
+    kq[a[i]] = kq.get(a[i],[]) + b[i]
+               ~~~~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate list (not "str") to list
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-bi9iv63s\main.py", line 12, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-bi9iv63s\main.py", line 7, in is_isomorphic
+    kq[a[i]] = kq.get(a[i],[]) + b[i]
+               ~~~~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate list (not "str") to list
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-scgj6slj\main.py", line 12, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-scgj6slj\main.py", line 7, in is_isomorphic
+    kq[a[i]] = kq.get(a[i],[]) + b[i]
+               ~~~~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate list (not "str") to list
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-hopugg_u\main.py", line 12, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-hopugg_u\main.py", line 7, in is_isomorphic
+    kq[a[i]] = kq.get(a[i],[]) + b[i]
+               ~~~~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate list (not "str") to list

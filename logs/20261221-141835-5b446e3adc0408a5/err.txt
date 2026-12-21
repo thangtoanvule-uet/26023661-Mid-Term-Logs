@@ -1,0 +1,150 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-dm4jh76e\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-wvimk3j5\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-oks4wkbu\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-7j27fttj\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-9ep3guiv\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-xmg1nsqh\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-eu8vzgn9\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-1kqx9r5p\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-dxbo4rjs\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-zfwr61qg\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-75jmrjsy\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ql7947vr\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-tqjfrtv_\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-60gjuekx\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-wuzp3u7w\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-yuiblrol\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-0bix_tjj\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-uba2sci9\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-sbamrn5f\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-1n43cff6\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-qe_8fdox\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-2lred9t2\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-kkb8svhp\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-h0lzhsmf\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-68l3ul7f\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #26 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-8sz8yr4y\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #27 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-mp_nk1mq\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #28 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-c9b1mxsd\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #29 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-w16dz2t8\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #30 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-jne2rwgh\main.py", line 3, in <module>
+    n = sum(str(i).split())
+TypeError: unsupported operand type(s) for +: 'int' and 'str'

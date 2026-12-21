@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-5dn7zpyr\main.py", line 8
+    if len(kq) == len(a)):
+                        ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-j4p8q3d3\main.py", line 8
+    if len(kq) == len(a)):
+                        ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-yp5xa6aa\main.py", line 8
+    if len(kq) == len(a)):
+                        ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-9h29_yh5\main.py", line 8
+    if len(kq) == len(a)):
+                        ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-fy9avzvk\main.py", line 8
+    if len(kq) == len(a)):
+                        ^
+SyntaxError: unmatched ')'
+=== #6 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-1n1hsjkp\main.py", line 8
+    if len(kq) == len(a)):
+                        ^
+SyntaxError: unmatched ')'
+=== #7 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-0ivanm9v\main.py", line 8
+    if len(kq) == len(a)):
+                        ^
+SyntaxError: unmatched ')'

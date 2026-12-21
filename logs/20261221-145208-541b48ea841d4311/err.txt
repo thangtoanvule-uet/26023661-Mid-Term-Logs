@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-vupc73f7\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-9d_ae89g\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-xf2mrf0z\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-kh8n6ug7\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-0ozm2z9p\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-gtcg8v7y\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ndt1lj25\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-r6pvlhsn\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-tgr_ip86\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-tqgjpkxd\main.py", line 5, in <module>
+    print(sum("99"))
+          ~~~^^^^^^
+TypeError: unsupported operand type(s) for +: 'int' and 'str'

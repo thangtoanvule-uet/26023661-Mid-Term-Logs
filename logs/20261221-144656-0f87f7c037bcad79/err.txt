@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-rez0gt7a\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-fc94_gf7\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ausk2h_t\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-mx7fr1uz\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-dcbamluu\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ycgurj_o\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-sbpu8kp8\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-anwv2wkm\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-74l8x9g0\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-v9etlfx_\main.py", line 5, in <module>
+    sum("1","2")
+    ~~~^^^^^^^^^
+TypeError: sum() can't sum strings [use ''.join(seq) instead]

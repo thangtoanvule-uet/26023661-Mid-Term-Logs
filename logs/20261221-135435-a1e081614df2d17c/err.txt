@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-eml31x0l\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-zxxut8az\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-o78kii04\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-jaicoi4s\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-pi6w4v5c\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #6 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ojm7wudc\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #7 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-plhzp3sn\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #8 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-siv311ht\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #9 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-psj8onc3\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #10 ===
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-7m2l5p1r\main.py", line 12
+    h = -b/2a
+           ^
+SyntaxError: invalid decimal literal
